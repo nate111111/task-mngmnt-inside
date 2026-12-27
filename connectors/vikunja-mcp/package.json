@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@aimbitgmbh/vikunja-mcp": "^1.1.0"
+  }
+}
